@@ -1,0 +1,40 @@
+<html>
+
+<body>
+    <p id="i1"></p>
+    <p id="i2"></p>
+    <p id="i3"></p>
+    <p id="i4"></p>
+    <p id="i5"></p>
+    <script>
+        var x;
+        document.getElementById("i1").innerHTML = x + 1;
+        x = null;
+        document.getElementById("i2").innerHTML = x + 1;
+var i=1;
+while(i<=20){
+    document.write(i+"Hello<br>");
+    i=i+1;
+}
+var n=0;
+if(n>0){
+    document.getElementById("i3").innerHTML=n+"Is a Positive Number";
+}
+else if(n<0){
+    document.getElementById("i4").innerHTML=n+"Is a Negative Number";
+}
+else{
+    document.getElementById("i5").innerHTML=n+"Is Zero";
+}
+function f1(){
+ const x=30;
+ if(x>10){
+var y=x*2;
+ }   
+ document.getElementById("i4").innerHTML=y;
+}
+f1();
+</script>
+</body>
+
+</html>
